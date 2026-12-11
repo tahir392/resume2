@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h2>Contact Me</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h1>Send a Message</h1>
+
+    <form id="contactForm">
+        <input type="text" id="name"
+               placeholder="Enter Your Name" required>
+
+        <input type="email" id="email"
+               placeholder="Enter Your Email" required>
+
+        <textarea id="message"
+                  placeholder="Enter Message" required></textarea>
+
+        <button type="submit">Submit</button>
+        <p id="result"></p>
+    </form>
+</div>
+
+</body>
+</html>
